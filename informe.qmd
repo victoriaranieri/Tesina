@@ -10,7 +10,7 @@ format:
     geometry:
       - margin=2.54cm
     linestretch: 2
-    number-sections: false
+    number-sections: true
     toc: false
     header-includes:
       - |
@@ -25,15 +25,35 @@ format:
         \fancyhead[R]{\thepage}
         \renewcommand{\headrulewidth}{0pt}
         \fancypagestyle{plain}{\fancyhf{}\fancyhead[R]{\thepage}\renewcommand{\headrulewidth}{0pt}}
-        % Títulos APA: nivel 1 centrado y en negrita; nivel 2 a la izquierda en negrita;
+        % Títulos: nivel 1 a la izquierda y en negrita; nivel 2 a la izquierda en negrita;
         % nivel 3 a la izquierda en negrita y cursiva
         \usepackage{titlesec}
-        \titleformat{\section}{\normalfont\fontsize{12}{24}\bfseries\filcenter}{}{0pt}{}
-        \titleformat{\subsection}{\normalfont\fontsize{12}{24}\bfseries}{}{0pt}{}
-        \titleformat{\subsubsection}{\normalfont\fontsize{12}{24}\bfseries\itshape}{}{0pt}{}
+        \titleformat{\section}{\normalfont\fontsize{12}{24}\bfseries}{\thesection.}{0.5em}{}
+        \titleformat{\subsection}{\normalfont\fontsize{12}{24}\bfseries}{\thesubsection}{0.5em}{}
+        \titleformat{\subsubsection}{\normalfont\fontsize{12}{24}\bfseries\itshape}{\thesubsubsection}{0.5em}{}
         \titlespacing*{\section}{0pt}{0pt}{0pt}
         \titlespacing*{\subsection}{0pt}{0pt}{0pt}
         \titlespacing*{\subsubsection}{0pt}{0pt}{0pt}
 ---
 
-<!-- Acá empieza el texto de la tesina. -->
+# Resumen {.unnumbered}
+
+<!-- Pendiente: escribir el resumen. -->
+
+{{< pagebreak >}}
+
+# Introducción
+
+## Motivación
+
+Uno de los principales desafíos de la educación consiste en atender a las diferencias individuales que existen entre los estudiantes durante el proceso de aprendizaje. Los conocimientos previos, los ritmos de comprensión y las dificultades varían de un alumno a otro, lo que dificulta ofrecer un acompañamiento personalizado en contextos educativos donde un docente debe atender a múltiples estudiantes simultáneamente. En este sentido, contar con herramientas que permitan identificar estas diferencias y adaptar las actividades podría contribuir a mejorar los procesos de enseñanza y aprendizaje.
+
+Por otra parte, los avances recientes en inteligencia artificial generativa han abierto nuevas posibilidades en el ámbito educativo. Los estudiantes tienen acceso a herramientas capaces de explicar conceptos, resolver ejercicios, responder consultas y mantener conversaciones sobre una gran variedad de temas. Sin embargo, la disponibilidad de estas herramientas no garantiza por sí sola un aprendizaje efectivo, ya que los estudiantes no siempre cuentan con los recursos necesarios para reconocer qué aspectos no comprenden, identificar sus errores o formular preguntas que les permitan avanzar en su aprendizaje.
+
+Frente a esta situación, surge la necesidad de explorar nuevas formas de utilizar la inteligencia artificial en educación, que no se limiten a responder las consultas de los estudiantes y permitan asumir un papel más activo en el proceso de aprendizaje. Esto implica recopilar información a partir de sus respuestas e interacciones, estimar su estado de conocimiento e identificar qué contenidos requieren mayor atención. A partir de esto, sería posible seleccionar o generar actividades acordes con sus necesidades, proporcionar retroalimentación y orientar progresivamente su aprendizaje.
+
+En este marco, resulta interesante investigar distintos enfoques que permitan representar y estimar el conocimiento de un estudiante, realizar un seguimiento de su evolución y utilizar esa información para orientar las actividades posteriores. No existe una única manera de abordar este problema, ya que algunos enfoques se basan en respuestas a preguntas estructuradas, mientras que otros incorporan explícitamente la posibilidad de que el conocimiento cambie durante la práctica o utilizan interacciones más abiertas mediante inteligencia artificial.
+
+La motivación de este trabajo es, por lo tanto, explorar cómo la combinación de herramientas tecnológicas y métodos estadísticos puede contribuir al desarrollo de experiencias de aprendizaje más personalizadas. En particular, se busca analizar cómo estas herramientas pueden permitir estimar el estado de conocimiento de cada estudiante, identificar sus dificultades y ofrecer actividades adecuadas a sus necesidades, respetando sus propios ritmos de aprendizaje y permitiéndoles avanzar progresivamente hacia un determinado nivel de dominio.
+
+Se busca así investigar alternativas que permitan complementar la enseñanza tradicional, ofreciendo un espacio de aprendizaje personalizado que acompañe al estudiante fuera del aula y que pueda utilizarse, por ejemplo, para consolidar los contenidos trabajados durante las clases y prepararse para las evaluaciones.
