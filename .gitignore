@@ -1,0 +1,39 @@
+# Secretos: nunca subir
+.env
+*.key
+*API*KEY*
+*api*key*
+secrets*
+
+# Bibliografía y documentos (derechos de autor / notas personales)
+*.pdf
+*.docx
+*.doc
+
+# Salidas de Quarto
+/.quarto/
+*_files/
+*.tex.log
+informe.tex
+*.aux
+*.log
+*.out
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# R / editores
+.Rhistory
+.RData
+.Rproj.user/
+.vscode/
+.positron/
+
+# Temporales de Office y del sistema
+~$*
+~WRL*.tmp
+desktop.ini
+Thumbs.db

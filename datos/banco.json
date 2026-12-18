@@ -1,0 +1,933 @@
+{
+  "subtemas": [
+    {
+      "id": "s01",
+      "bloque": "Fundamentos",
+      "nombre": "Población, muestra, parámetro y estadístico",
+      "requiere": []
+    },
+    {
+      "id": "s02",
+      "bloque": "Fundamentos",
+      "nombre": "Media y desvío estándar",
+      "requiere": [
+        "s01"
+      ]
+    },
+    {
+      "id": "s03",
+      "bloque": "Fundamentos",
+      "nombre": "Distribución normal y estandarización (z)",
+      "requiere": [
+        "s02"
+      ]
+    },
+    {
+      "id": "s04",
+      "bloque": "Fundamentos",
+      "nombre": "Distribución muestral de la media y TCL",
+      "requiere": [
+        "s01",
+        "s03"
+      ]
+    },
+    {
+      "id": "s05",
+      "bloque": "Fundamentos",
+      "nombre": "Error estándar",
+      "requiere": [
+        "s02",
+        "s04"
+      ]
+    },
+    {
+      "id": "s06",
+      "bloque": "Fundamentos",
+      "nombre": "Distribución t de Student y grados de libertad",
+      "requiere": [
+        "s03",
+        "s05"
+      ]
+    },
+    {
+      "id": "s07",
+      "bloque": "Fundamentos",
+      "nombre": "Valor crítico y lectura de tablas",
+      "requiere": [
+        "s03",
+        "s06"
+      ]
+    },
+    {
+      "id": "s08",
+      "bloque": "Intervalos de confianza",
+      "nombre": "Margen de error",
+      "requiere": [
+        "s05",
+        "s07"
+      ]
+    },
+    {
+      "id": "s09",
+      "bloque": "Intervalos de confianza",
+      "nombre": "Construcción del IC para una media",
+      "requiere": [
+        "s08"
+      ]
+    },
+    {
+      "id": "s10",
+      "bloque": "Intervalos de confianza",
+      "nombre": "Qué afecta el ancho del IC",
+      "requiere": [
+        "s08"
+      ]
+    },
+    {
+      "id": "s11",
+      "bloque": "Intervalos de confianza",
+      "nombre": "Interpretación del IC",
+      "requiere": [
+        "s09"
+      ]
+    },
+    {
+      "id": "s12",
+      "bloque": "Test de hipótesis",
+      "nombre": "Hipótesis nula y alternativa",
+      "requiere": [
+        "s01"
+      ]
+    },
+    {
+      "id": "s13",
+      "bloque": "Test de hipótesis",
+      "nombre": "Estadístico de prueba y p-valor",
+      "requiere": [
+        "s04",
+        "s05",
+        "s12"
+      ]
+    },
+    {
+      "id": "s14",
+      "bloque": "Test de hipótesis",
+      "nombre": "Nivel de significancia y decisión",
+      "requiere": [
+        "s13"
+      ]
+    },
+    {
+      "id": "s15",
+      "bloque": "Test de hipótesis",
+      "nombre": "Errores tipo I y II",
+      "requiere": [
+        "s14"
+      ]
+    },
+    {
+      "id": "s16",
+      "bloque": "Test de hipótesis",
+      "nombre": "Test unilateral y bilateral",
+      "requiere": [
+        "s12",
+        "s14"
+      ]
+    },
+    {
+      "id": "s17",
+      "bloque": "Conexión",
+      "nombre": "Relación entre IC y test",
+      "requiere": [
+        "s11",
+        "s14"
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "s01_q1",
+      "subtema": "s01",
+      "enunciado": "Se encuesta a 200 de los 5000 estudiantes de una facultad para conocer su gasto mensual en transporte. ¿Cuál es la población?",
+      "opciones": [
+        "Los estudiantes que respondieron la encuesta",
+        "Los 200 estudiantes encuestados",
+        "Los 5000 estudiantes de la facultad",
+        "El gasto promedio de los encuestados"
+      ],
+      "correcta": 2,
+      "b_dificultad": -1.5,
+      "explicacion": "La población es el conjunto completo sobre el que se quiere concluir; los 200 son la muestra."
+    },
+    {
+      "id": "s01_q2",
+      "subtema": "s01",
+      "enunciado": "El gasto promedio de los 200 estudiantes encuestados fue de $8.400. Ese valor es:",
+      "opciones": [
+        "Un parámetro",
+        "La población",
+        "Un error estándar",
+        "Un estadístico"
+      ],
+      "correcta": 3,
+      "b_dificultad": -1.11,
+      "explicacion": "Es un valor calculado a partir de una muestra, por lo tanto es un estadístico."
+    },
+    {
+      "id": "s01_q3",
+      "subtema": "s01",
+      "enunciado": "¿Cuál de los siguientes es un parámetro?",
+      "opciones": [
+        "La proporción de 500 encuestados que apoya la ley",
+        "La proporción de todos los votantes del país que apoya una ley",
+        "El desvío estándar de los datos de la muestra",
+        "La media de una muestra de 30 votantes"
+      ],
+      "correcta": 1,
+      "b_dificultad": -0.71,
+      "explicacion": "Un parámetro describe a toda la población; los otros valores salen de muestras."
+    },
+    {
+      "id": "s02_q1",
+      "subtema": "s02",
+      "enunciado": "¿Cuál es la media de los datos 2, 4, 6, 8, 10?",
+      "opciones": [
+        "30",
+        "8",
+        "6",
+        "5"
+      ],
+      "correcta": 2,
+      "b_dificultad": -1.26,
+      "explicacion": "(2+4+6+8+10)/5 = 30/5 = 6."
+    },
+    {
+      "id": "s02_q2",
+      "subtema": "s02",
+      "enunciado": "Dos muestras tienen la misma media. La muestra A tiene desvío estándar 2 y la B tiene desvío estándar 5. ¿Qué se concluye?",
+      "opciones": [
+        "Las dos muestras tienen la misma dispersión",
+        "Los datos de B están más dispersos alrededor de la media",
+        "Los datos de A están más dispersos alrededor de la media",
+        "B tiene una media mayor"
+      ],
+      "correcta": 1,
+      "b_dificultad": -0.95,
+      "explicacion": "El desvío estándar mide la dispersión; a mayor desvío, mayor dispersión."
+    },
+    {
+      "id": "s02_q3",
+      "subtema": "s02",
+      "enunciado": "¿Cuál es el desvío estándar muestral de los datos 3, 5, 7?",
+      "opciones": [
+        "4",
+        "2,67",
+        "2",
+        "1,63"
+      ],
+      "correcta": 2,
+      "b_dificultad": -0.55,
+      "explicacion": "Media 5; suma de cuadrados 4+0+4=8; varianza 8/(3−1)=4; desvío 2."
+    },
+    {
+      "id": "s03_q1",
+      "subtema": "s03",
+      "enunciado": "Una variable X sigue una N(100; 15). ¿Cuál es el valor z de x = 130?",
+      "opciones": [
+        "30",
+        "−2",
+        "0,5",
+        "2"
+      ],
+      "correcta": 3,
+      "b_dificultad": -0.95,
+      "explicacion": "z = (130−100)/15 = 2."
+    },
+    {
+      "id": "s03_q2",
+      "subtema": "s03",
+      "enunciado": "En una normal estándar, ¿cuál es aproximadamente P(Z < 1,96)?",
+      "opciones": [
+        "0,90",
+        "0,975",
+        "0,025",
+        "0,95"
+      ],
+      "correcta": 1,
+      "b_dificultad": -0.55,
+      "explicacion": "El área a la izquierda de 1,96 es 0,975."
+    },
+    {
+      "id": "s03_q3",
+      "subtema": "s03",
+      "enunciado": "Las notas de un examen siguen una N(70; 10). ¿Qué proporción aproximada de alumnos supera 80 puntos?",
+      "opciones": [
+        "0,84",
+        "0,34",
+        "0,16",
+        "0,50"
+      ],
+      "correcta": 2,
+      "b_dificultad": -0.16,
+      "explicacion": "z = (80−70)/10 = 1 y P(Z > 1) ≈ 0,16."
+    },
+    {
+      "id": "s04_q1",
+      "subtema": "s04",
+      "enunciado": "¿Qué afirma el Teorema Central del Límite?",
+      "opciones": [
+        "Al aumentar n, la población se vuelve normal",
+        "La media muestral es siempre igual a la media poblacional",
+        "Los datos de cualquier muestra siguen una distribución normal",
+        "Para n grande, la media muestral es aproximadamente normal sin importar la forma de la población"
+      ],
+      "correcta": 3,
+      "b_dificultad": -0.55,
+      "explicacion": "El TCL habla de la distribución de la media muestral, no de la población ni de los datos."
+    },
+    {
+      "id": "s04_q2",
+      "subtema": "s04",
+      "enunciado": "Si se aumenta el tamaño de la muestra, la variabilidad de las medias muestrales:",
+      "opciones": [
+        "Se vuelve igual a la de la población",
+        "Disminuye",
+        "Aumenta",
+        "No cambia"
+      ],
+      "correcta": 1,
+      "b_dificultad": -0.16,
+      "explicacion": "La variabilidad de la media es σ/√n, que baja al aumentar n."
+    },
+    {
+      "id": "s04_q3",
+      "subtema": "s04",
+      "enunciado": "Una población es muy asimétrica. ¿Con cuál de estos tamaños de muestra es más razonable aproximar la distribución de la media muestral por una normal?",
+      "opciones": [
+        "Con cualquiera, el TCL no depende de n",
+        "n = 5",
+        "n = 10",
+        "n = 100"
+      ],
+      "correcta": 3,
+      "b_dificultad": 0.24,
+      "explicacion": "El TCL es un resultado para n grande; con n chico la asimetría todavía se nota."
+    },
+    {
+      "id": "s05_q1",
+      "subtema": "s05",
+      "enunciado": "Una población tiene σ = 20. ¿Cuál es el error estándar de la media con n = 100?",
+      "opciones": [
+        "200",
+        "0,2",
+        "2",
+        "20"
+      ],
+      "correcta": 2,
+      "b_dificultad": -0.32,
+      "explicacion": "σ/√n = 20/10 = 2."
+    },
+    {
+      "id": "s05_q2",
+      "subtema": "s05",
+      "enunciado": "¿Cuál es la diferencia entre desvío estándar y error estándar?",
+      "opciones": [
+        "Son lo mismo con distinto nombre",
+        "El error estándar mide la dispersión de los datos y el desvío la de la media",
+        "El desvío mide la dispersión de los datos; el error estándar mide la dispersión de la media muestral",
+        "El desvío es de la muestra y el error estándar es de la población"
+      ],
+      "correcta": 2,
+      "b_dificultad": 0.08,
+      "explicacion": "El error estándar es el desvío de la distribución muestral de la media."
+    },
+    {
+      "id": "s05_q3",
+      "subtema": "s05",
+      "enunciado": "Para reducir a la mitad el error estándar de la media, el tamaño de la muestra debe:",
+      "opciones": [
+        "Duplicarse",
+        "Multiplicarse por 1,41",
+        "Reducirse a la mitad",
+        "Cuadruplicarse"
+      ],
+      "correcta": 3,
+      "b_dificultad": 0.39,
+      "explicacion": "Como SE = σ/√n, dividir SE por 2 exige multiplicar n por 4."
+    },
+    {
+      "id": "s05_q4",
+      "subtema": "s05",
+      "enunciado": "Una muestra de n = 36 tiene s = 12. ¿Cuál es el error estándar estimado de la media?",
+      "opciones": [
+        "2",
+        "12",
+        "0,33",
+        "6"
+      ],
+      "correcta": 0,
+      "b_dificultad": 0.63,
+      "explicacion": "s/√n = 12/6 = 2."
+    },
+    {
+      "id": "s06_q1",
+      "subtema": "s06",
+      "enunciado": "¿Cuándo corresponde usar la distribución t en lugar de la normal para una media?",
+      "opciones": [
+        "Cuando σ es desconocido y se estima con s",
+        "Cuando se conoce σ",
+        "Cuando n es mayor que 100",
+        "Cuando la media muestral es grande"
+      ],
+      "correcta": 0,
+      "b_dificultad": -0.16,
+      "explicacion": "Al estimar σ con s se agrega incertidumbre y se usa t."
+    },
+    {
+      "id": "s06_q2",
+      "subtema": "s06",
+      "enunciado": "Se calcula un IC para la media con una muestra de n = 15. ¿Cuántos grados de libertad tiene la t?",
+      "opciones": [
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "correcta": 1,
+      "b_dificultad": 0.16,
+      "explicacion": "gl = n − 1 = 14."
+    },
+    {
+      "id": "s06_q3",
+      "subtema": "s06",
+      "enunciado": "Comparada con la normal estándar, la distribución t con pocos grados de libertad tiene:",
+      "opciones": [
+        "La misma forma exacta",
+        "Colas más pesadas",
+        "Mayor media",
+        "Colas más livianas"
+      ],
+      "correcta": 1,
+      "b_dificultad": 0.47,
+      "explicacion": "La t tiene más probabilidad en las colas; se parece más a la normal al aumentar los gl."
+    },
+    {
+      "id": "s07_q1",
+      "subtema": "s07",
+      "enunciado": "¿Cuál es el valor crítico z para un intervalo de confianza de 95% (bilateral)?",
+      "opciones": [
+        "1,28",
+        "1,645",
+        "2,576",
+        "1,96"
+      ],
+      "correcta": 3,
+      "b_dificultad": -0.32,
+      "explicacion": "Deja 2,5% en cada cola."
+    },
+    {
+      "id": "s07_q2",
+      "subtema": "s07",
+      "enunciado": "¿Cuál es el valor crítico t para un intervalo de 95% (bilateral) con 9 grados de libertad?",
+      "opciones": [
+        "2,262",
+        "1,833",
+        "1,96",
+        "2,228"
+      ],
+      "correcta": 0,
+      "b_dificultad": 0.08,
+      "explicacion": "La t con 9 gl deja 2,5% en cada cola; 1,96 es el valor de la normal y 2,228 corresponde a 10 gl."
+    },
+    {
+      "id": "s07_q3",
+      "subtema": "s07",
+      "enunciado": "¿Cuál es el valor crítico z para un IC de 99% (bilateral)?",
+      "opciones": [
+        "2,326",
+        "2,576",
+        "3,09",
+        "1,96"
+      ],
+      "correcta": 1,
+      "b_dificultad": 0.47,
+      "explicacion": "Deja 0,5% en cada cola; 2,326 sería el unilateral al 99%."
+    },
+    {
+      "id": "s08_q1",
+      "subtema": "s08",
+      "enunciado": "¿Qué dos cantidades se multiplican para obtener el margen de error de una media?",
+      "opciones": [
+        "El nivel de confianza y la media",
+        "La media y el desvío",
+        "El tamaño de la muestra y el desvío",
+        "El valor crítico y el error estándar"
+      ],
+      "correcta": 3,
+      "b_dificultad": -0.08,
+      "explicacion": "ME = valor crítico × error estándar."
+    },
+    {
+      "id": "s08_q2",
+      "subtema": "s08",
+      "enunciado": "El error estándar de una media es 2 y el valor crítico para un IC de 95% es 1,96. ¿Cuál es el margen de error?",
+      "opciones": [
+        "1,96",
+        "3,92",
+        "0,98",
+        "2"
+      ],
+      "correcta": 1,
+      "b_dificultad": 0.32,
+      "explicacion": "ME = valor crítico × error estándar = 1,96 × 2 = 3,92."
+    },
+    {
+      "id": "s08_q3",
+      "subtema": "s08",
+      "enunciado": "El error estándar de una media es 2 y el valor crítico t para un IC de 95% (15 gl) es 2,131. ¿Cuál es el margen de error?",
+      "opciones": [
+        "2,13",
+        "4,26",
+        "3,92",
+        "1,07"
+      ],
+      "correcta": 1,
+      "b_dificultad": 0.63,
+      "explicacion": "ME = 2,131 × 2 ≈ 4,26; 3,92 sería el resultado usando z = 1,96."
+    },
+    {
+      "id": "s08_q4",
+      "subtema": "s08",
+      "enunciado": "Una encuesta estima 52% de apoyo con un margen de error de ±3 puntos al 95%. ¿Cómo se interpreta ese margen?",
+      "opciones": [
+        "Hay 3% de probabilidad de que la encuesta esté mal",
+        "El valor verdadero está seguro entre 49% y 55%",
+        "El 3% de los encuestados no respondió bien",
+        "Se espera que la estimación esté a menos de 3 puntos del valor verdadero en el 95% de las muestras posibles"
+      ],
+      "correcta": 3,
+      "b_dificultad": 0.87,
+      "explicacion": "El margen cuantifica la distancia típica entre la estimación y el parámetro bajo el nivel de confianza elegido."
+    },
+    {
+      "id": "s09_q1",
+      "subtema": "s09",
+      "enunciado": "Una muestra tiene x̄ = 50 y error estándar 2. Con valor crítico 1,96, ¿cuál es el IC de 95% para μ?",
+      "opciones": [
+        "(46,08; 53,92)",
+        "(40,20; 59,80)",
+        "(45,87; 54,13)",
+        "(48,00; 52,00)"
+      ],
+      "correcta": 0,
+      "b_dificultad": 0.16,
+      "explicacion": "50 ± 1,96 × 2 = 50 ± 3,92."
+    },
+    {
+      "id": "s09_q2",
+      "subtema": "s09",
+      "enunciado": "Una muestra tiene x̄ = 50 y error estándar 2. Con el valor crítico t = 2,064 (95%), ¿cuál es el IC para μ?",
+      "opciones": [
+        "(45,87; 54,13)",
+        "(46,08; 53,92)",
+        "(40,00; 60,00)",
+        "(47,94; 52,06)"
+      ],
+      "correcta": 0,
+      "b_dificultad": 0.47,
+      "explicacion": "50 ± 2,064 × 2 = 50 ± 4,13; (46,08; 53,92) usaría z = 1,96."
+    },
+    {
+      "id": "s09_q3",
+      "subtema": "s09",
+      "enunciado": "Una muestra tiene x̄ = 50 y error estándar 2. Con valor crítico 1,645, ¿cuál es el IC de 90% para μ?",
+      "opciones": [
+        "(47,44; 52,56)",
+        "(46,08; 53,92)",
+        "(48,00; 52,00)",
+        "(46,71; 53,29)"
+      ],
+      "correcta": 3,
+      "b_dificultad": 0.79,
+      "explicacion": "50 ± 1,645 × 2 = 50 ± 3,29."
+    },
+    {
+      "id": "s10_q1",
+      "subtema": "s10",
+      "enunciado": "Un investigador quiere IC más angostos sin bajar el 95% de confianza. ¿Qué puede hacer?",
+      "opciones": [
+        "Aumentar el desvío estándar",
+        "Aumentar el tamaño de la muestra",
+        "Usar un valor crítico mayor",
+        "Bajar el tamaño de la muestra"
+      ],
+      "correcta": 1,
+      "b_dificultad": 0.08,
+      "explicacion": "Al aumentar n baja el error estándar y se achica el ancho."
+    },
+    {
+      "id": "s10_q2",
+      "subtema": "s10",
+      "enunciado": "Con los mismos datos, ¿qué ocurre con el ancho del IC al pasar de 95% a 99% de confianza?",
+      "opciones": [
+        "Depende de la media",
+        "Disminuye",
+        "No cambia",
+        "Aumenta"
+      ],
+      "correcta": 3,
+      "b_dificultad": 0.39,
+      "explicacion": "Mayor confianza exige un valor crítico mayor."
+    },
+    {
+      "id": "s10_q3",
+      "subtema": "s10",
+      "enunciado": "Para reducir el ancho de un IC a la mitad (mismo nivel de confianza y σ), el tamaño de la muestra debe:",
+      "opciones": [
+        "Cuadruplicarse",
+        "Reducirse a la mitad",
+        "Duplicarse",
+        "Multiplicarse por 1,41"
+      ],
+      "correcta": 0,
+      "b_dificultad": 0.71,
+      "explicacion": "El ancho es proporcional a 1/√n."
+    },
+    {
+      "id": "s10_q4",
+      "subtema": "s10",
+      "enunciado": "Con los mismos datos se calculan un IC de 90% y uno de 95%. ¿Cuál es más angosto y por qué?",
+      "opciones": [
+        "El de 90%, porque usa un error estándar menor",
+        "El de 95%, porque es más preciso",
+        "El de 90%, porque usa un valor crítico menor",
+        "Tienen el mismo ancho"
+      ],
+      "correcta": 2,
+      "b_dificultad": 0.95,
+      "explicacion": "El error estándar es igual; cambia solo el valor crítico."
+    },
+    {
+      "id": "s11_q1",
+      "subtema": "s11",
+      "enunciado": "Un IC de 95% para μ es (42; 58). ¿Cuál es la interpretación correcta del 95%?",
+      "opciones": [
+        "Hay 95% de probabilidad de que μ esté entre 42 y 58",
+        "El 95% de las medias muestrales están entre 42 y 58",
+        "Si se repitiera el muestreo muchas veces, cerca del 95% de los IC construidos contendrían a μ",
+        "El 95% de los datos están entre 42 y 58"
+      ],
+      "correcta": 2,
+      "b_dificultad": 0.47,
+      "explicacion": "La confianza se refiere al procedimiento a largo plazo, no a un intervalo ya calculado."
+    },
+    {
+      "id": "s11_q2",
+      "subtema": "s11",
+      "enunciado": "Una vez calculado el IC (42; 58), ¿cuál es la probabilidad de que contenga a μ?",
+      "opciones": [
+        "0,95",
+        "0,05",
+        "0 o 1: lo contiene o no, aunque no sabemos cuál",
+        "Depende del tamaño de la muestra"
+      ],
+      "correcta": 2,
+      "b_dificultad": 0.79,
+      "explicacion": "Con el intervalo ya fijo, μ está adentro o afuera; el 95% describe el método."
+    },
+    {
+      "id": "s11_q3",
+      "subtema": "s11",
+      "enunciado": "El valor 60 queda fuera del IC de 95% (42; 58) para μ. ¿Qué se puede decir?",
+      "opciones": [
+        "Se demostró que μ no es 60",
+        "Hay 5% de probabilidad de que μ sea 60",
+        "60 no es un valor plausible para μ con ese nivel de confianza",
+        "μ vale seguro menos de 58"
+      ],
+      "correcta": 2,
+      "b_dificultad": 1.11,
+      "explicacion": "Los valores fuera del IC son poco compatibles con los datos, pero no queda demostrado nada con certeza."
+    },
+    {
+      "id": "s11_q4",
+      "subtema": "s11",
+      "enunciado": "Un IC de 95% para una media es (42; 58). ¿Cuál de estas afirmaciones es incorrecta?",
+      "opciones": [
+        "El 95% de los individuos de la población tiene valores entre 42 y 58",
+        "El método captura μ en el 95% de las muestras",
+        "El intervalo es una estimación de la media poblacional",
+        "Con otro nivel de confianza el intervalo sería distinto"
+      ],
+      "correcta": 0,
+      "b_dificultad": 1.34,
+      "explicacion": "El IC es para la media, no para los valores individuales, que se dispersan mucho más."
+    },
+    {
+      "id": "s12_q1",
+      "subtema": "s12",
+      "enunciado": "Se quiere probar si el tiempo medio de espera de una guardia supera los 10 minutos. ¿Cuáles son las hipótesis?",
+      "opciones": [
+        "H0: μ = 10; H1: μ < 10",
+        "H0: μ > 10; H1: μ = 10",
+        "H0: x̄ = 10; H1: x̄ > 10",
+        "H0: μ = 10; H1: μ > 10"
+      ],
+      "correcta": 3,
+      "b_dificultad": -0.71,
+      "explicacion": "H1 contiene lo que se quiere probar y H0 la igualdad de referencia."
+    },
+    {
+      "id": "s12_q2",
+      "subtema": "s12",
+      "enunciado": "¿Qué caracteriza a la hipótesis nula H0?",
+      "opciones": [
+        "Contiene la igualdad y representa la situación de referencia o sin efecto",
+        "Es lo que el investigador quiere demostrar",
+        "Siempre es falsa",
+        "Se formula a partir de los datos de la muestra"
+      ],
+      "correcta": 0,
+      "b_dificultad": -0.32,
+      "explicacion": "H0 es el punto de partida que se intenta refutar con los datos."
+    },
+    {
+      "id": "s12_q3",
+      "subtema": "s12",
+      "enunciado": "¿Qué hay de incorrecto en plantear H0: x̄ = 10?",
+      "opciones": [
+        "Las hipótesis se plantean sobre parámetros, no sobre estadísticos",
+        "La media debería ser 0",
+        "Nada, es una forma válida",
+        "Falta una desigualdad"
+      ],
+      "correcta": 0,
+      "b_dificultad": -0.0,
+      "explicacion": "x̄ es un estadístico que cambia con la muestra; la hipótesis es sobre μ."
+    },
+    {
+      "id": "s13_q1",
+      "subtema": "s13",
+      "enunciado": "Se prueba H0: μ = 50 con x̄ = 52 y error estándar 2. ¿Cuál es el estadístico z?",
+      "opciones": [
+        "1,0",
+        "0,5",
+        "2,0",
+        "4,0"
+      ],
+      "correcta": 0,
+      "b_dificultad": -0.0,
+      "explicacion": "z = (52 − 50)/2 = 1."
+    },
+    {
+      "id": "s13_q2",
+      "subtema": "s13",
+      "enunciado": "¿Qué es el p-valor?",
+      "opciones": [
+        "La probabilidad de cometer un error",
+        "La probabilidad de que H1 sea cierta",
+        "La probabilidad de obtener un resultado al menos tan extremo como el observado si H0 es cierta",
+        "La probabilidad de que H0 sea cierta"
+      ],
+      "correcta": 2,
+      "b_dificultad": 0.32,
+      "explicacion": "El p-valor se calcula suponiendo que H0 es verdadera."
+    },
+    {
+      "id": "s13_q3",
+      "subtema": "s13",
+      "enunciado": "En un test bilateral se obtiene z = 2,0. ¿Cuál es el p-valor?",
+      "opciones": [
+        "0,05",
+        "0,977",
+        "0,0455",
+        "0,0228"
+      ],
+      "correcta": 2,
+      "b_dificultad": 0.63,
+      "explicacion": "2 × P(Z > 2) = 2 × 0,0228 = 0,0455."
+    },
+    {
+      "id": "s13_q4",
+      "subtema": "s13",
+      "enunciado": "Un test da p = 0,03. ¿Cuál de estas afirmaciones es incorrecta?",
+      "opciones": [
+        "Hay cierta evidencia contra H0",
+        "Con α = 0,05 se rechazaría H0",
+        "La probabilidad de que H0 sea cierta es 0,03",
+        "Si H0 fuera cierta, un resultado así de extremo tendría 3% de probabilidad"
+      ],
+      "correcta": 2,
+      "b_dificultad": 0.87,
+      "explicacion": "El p-valor no es la probabilidad de la hipótesis; es la probabilidad de los datos bajo H0."
+    },
+    {
+      "id": "s14_q1",
+      "subtema": "s14",
+      "enunciado": "Un test da p = 0,03 y se usa α = 0,05. ¿Cuál es la decisión?",
+      "opciones": [
+        "Rechazar H0",
+        "Aceptar H0",
+        "Repetir con α = 0,03",
+        "No rechazar H0"
+      ],
+      "correcta": 0,
+      "b_dificultad": -0.32,
+      "explicacion": "p ≤ α lleva a rechazar H0."
+    },
+    {
+      "id": "s14_q2",
+      "subtema": "s14",
+      "enunciado": "Un test da p = 0,08 y se usa α = 0,05. ¿Cuál es la decisión?",
+      "opciones": [
+        "Rechazar H0 con un 8% de error",
+        "Rechazar H0",
+        "Aceptar H1",
+        "No rechazar H0"
+      ],
+      "correcta": 3,
+      "b_dificultad": 0.08,
+      "explicacion": "p > α: no hay evidencia suficiente para rechazar H0."
+    },
+    {
+      "id": "s14_q3",
+      "subtema": "s14",
+      "enunciado": "Si no se rechaza H0, ¿cuál es la conclusión más correcta?",
+      "opciones": [
+        "No hay evidencia suficiente en contra de H0",
+        "Se demostró que H0 es verdadera",
+        "Se acepta H1",
+        "Se demostró que H1 es falsa con certeza"
+      ],
+      "correcta": 0,
+      "b_dificultad": 0.39,
+      "explicacion": "No rechazar no equivale a demostrar que H0 es cierta."
+    },
+    {
+      "id": "s15_q1",
+      "subtema": "s15",
+      "enunciado": "¿Qué es un error tipo I?",
+      "opciones": [
+        "Equivocarse al calcular el estadístico",
+        "Rechazar H0 cuando H0 es verdadera",
+        "Aceptar H1 cuando H1 es verdadera",
+        "No rechazar H0 cuando H0 es falsa"
+      ],
+      "correcta": 1,
+      "b_dificultad": -0.08,
+      "explicacion": "Es un falso positivo."
+    },
+    {
+      "id": "s15_q2",
+      "subtema": "s15",
+      "enunciado": "La probabilidad de cometer un error tipo I es igual a:",
+      "opciones": [
+        "El nivel de significancia α",
+        "El p-valor",
+        "1 − α",
+        "La potencia del test"
+      ],
+      "correcta": 0,
+      "b_dificultad": 0.32,
+      "explicacion": "Por definición, α es la probabilidad de rechazar H0 siendo verdadera."
+    },
+    {
+      "id": "s15_q3",
+      "subtema": "s15",
+      "enunciado": "Con el mismo n, si se baja α de 0,05 a 0,01, la probabilidad de error tipo II (β):",
+      "opciones": [
+        "Aumenta",
+        "No cambia",
+        "Disminuye",
+        "Se vuelve cero"
+      ],
+      "correcta": 0,
+      "b_dificultad": 0.63,
+      "explicacion": "Ser más exigente para rechazar vuelve más difícil detectar efectos reales."
+    },
+    {
+      "id": "s16_q1",
+      "subtema": "s16",
+      "enunciado": "Un fabricante dice que sus lámparas duran 1000 horas, pero se sospecha que duran menos. ¿Qué test corresponde?",
+      "opciones": [
+        "No hace falta un test",
+        "Bilateral (H1: μ ≠ 1000)",
+        "Unilateral derecho (H1: μ > 1000)",
+        "Unilateral izquierdo (H1: μ < 1000)"
+      ],
+      "correcta": 3,
+      "b_dificultad": 0.16,
+      "explicacion": "La sospecha tiene una dirección: menos."
+    },
+    {
+      "id": "s16_q2",
+      "subtema": "s16",
+      "enunciado": "Con α = 0,05, ¿cuál es el valor crítico z de un test unilateral derecho?",
+      "opciones": [
+        "1,96",
+        "2,326",
+        "1,28",
+        "1,645"
+      ],
+      "correcta": 3,
+      "b_dificultad": 0.47,
+      "explicacion": "Deja 5% en una sola cola."
+    },
+    {
+      "id": "s16_q3",
+      "subtema": "s16",
+      "enunciado": "Con un estadístico z = 1,8, el p-valor bilateral es 0,072 y el unilateral derecho es 0,036. Con α = 0,05, ¿qué ocurre?",
+      "opciones": [
+        "Ninguno rechaza H0",
+        "El unilateral derecho rechaza H0 y el bilateral no",
+        "El bilateral rechaza H0 y el unilateral no",
+        "Ambos rechazan H0"
+      ],
+      "correcta": 1,
+      "b_dificultad": 0.79,
+      "explicacion": "0,036 < 0,05 y 0,072 > 0,05."
+    },
+    {
+      "id": "s17_q1",
+      "subtema": "s17",
+      "enunciado": "El IC de 95% para μ es (46; 54). Con α = 0,05, ¿qué decide el test bilateral de H0: μ = 50?",
+      "opciones": [
+        "Rechazar H0, porque el IC es angosto",
+        "No se puede decidir con un IC",
+        "Rechazar H0, porque 50 es el centro",
+        "No rechazar H0, porque 50 está dentro del intervalo"
+      ],
+      "correcta": 3,
+      "b_dificultad": 0.87,
+      "explicacion": "Un valor dentro del IC de nivel 1−α no se rechaza al nivel α."
+    },
+    {
+      "id": "s17_q2",
+      "subtema": "s17",
+      "enunciado": "El IC de 95% para μ es (46; 54). Para H0: μ = 56 contra H1: μ ≠ 56 con α = 0,05, la decisión es:",
+      "opciones": [
+        "No rechazar H0",
+        "Rechazar H0 solo si n es grande",
+        "Depende de la desviación estándar",
+        "Rechazar H0, porque 56 queda fuera del intervalo"
+      ],
+      "correcta": 3,
+      "b_dificultad": 1.18,
+      "explicacion": "56 no es un valor compatible con los datos al 95%."
+    },
+    {
+      "id": "s17_q3",
+      "subtema": "s17",
+      "enunciado": "¿Por qué un IC de 95% y un test bilateral con α = 0,05 llevan a la misma decisión?",
+      "opciones": [
+        "Porque el IC de 95% corresponde a α = 0,10",
+        "No siempre coinciden",
+        "Porque ambos usan el mismo p-valor",
+        "H0: μ = μ0 se rechaza exactamente cuando μ0 cae fuera del IC de nivel 1 − α"
+      ],
+      "correcta": 3,
+      "b_dificultad": 1.5,
+      "explicacion": "Ambos usan el mismo estadístico y el mismo valor crítico."
+    }
+  ]
+}
