@@ -77,7 +77,7 @@ Se busca así investigar alternativas que permitan complementar la enseñanza tr
 
 El aprendizaje adaptativo es un enfoque educativo que busca ajustar las actividades, los contenidos y las estrategias de enseñanza en función de las características y necesidades de cada estudiante. A diferencia de la enseñanza tradicional, en la que todos los alumnos suelen seguir una misma secuencia de actividades, los sistemas adaptativos utilizan información sobre el desempeño y las interacciones de cada persona para modificar dinámicamente su recorrido de aprendizaje.
 
-Uno de los componentes fundamentales de estos sistemas es el modelado del estudiante (student modeling), cuyo propósito es representar el estado de conocimiento de una persona a partir de información observable, como sus respuestas, errores, solicitudes de ayuda y desempeño en distintas actividades. Esto permite inferir aspectos que no pueden observarse directamente, como el grado de dominio de un determinado concepto o la existencia de dificultades en su comprensión.
+Uno de los componentes fundamentales de estos sistemas es el modelado del estudiante (*student modeling*), cuyo propósito es representar el estado de conocimiento de una persona a partir de información observable, como sus respuestas, errores, solicitudes de ayuda y desempeño en distintas actividades. Esto permite inferir aspectos que no pueden observarse directamente, como el grado de dominio de un determinado concepto o la existencia de dificultades en su comprensión.
 
 La estimación del conocimiento representa un desafío, dado que el desempeño observado no siempre refleja de manera exacta lo que el estudiante sabe. Por ejemplo, una respuesta correcta no necesariamente indica que haya comprendido el contenido, así como una respuesta incorrecta puede deberse a un error, aun cuando el estudiante comprenda el concepto evaluado.  Además, el conocimiento no necesariamente permanece constante y puede evolucionar a medida que la persona practica, recibe explicaciones y obtiene retroalimentación.
 
@@ -103,8 +103,18 @@ Estudiar e implementar distintos enfoques para estimar el estado de conocimiento
 
 ## Objetivos específicos
 
-- Analizar distintos modelos y enfoques para la estimación del conocimiento del estudiante, incluyendo métodos de inferencia bayesiana con niveles discretos, Bayesian Knowledge Tracing y enfoques basados en modelos de lenguaje, identificando sus fundamentos, supuestos y limitaciones.
+- Analizar distintos modelos y enfoques para la estimación del conocimiento del estudiante, incluyendo métodos de inferencia bayesiana con niveles discretos, *Bayesian Knowledge Tracing* y enfoques basados en modelos de lenguaje, identificando sus fundamentos, supuestos y limitaciones.
 
 - Estructurar el dominio de conocimiento correspondiente a los contenidos de test de hipótesis e intervalos de confianza, identificando sus subtemas, las relaciones de precedencia entre ellos y sus respectivos niveles de dificultad.
 
 **(continuar)**
+
+# Marco teórico
+
+## Aprendizaje personalizado y aprendizaje adaptativo
+
+El aprendizaje personalizado parte de la idea de que los estudiantes presentan características, conocimientos previos y necesidades diferentes, por lo que una misma estrategia de enseñanza no necesariamente resulta igualmente adecuada para todos. Su objetivo es contemplar esas diferencias y ofrecer experiencias educativas que respondan a las particularidades de cada persona.
+
+Dentro de este concepto, el aprendizaje adaptativo permite ajustar las actividades y los contenidos en función de la información que se obtiene sobre el desempeño del estudiante. La adaptación no se define exclusivamente al comienzo del proceso, sino que puede actualizarse continuamente a partir de las interacciones que se producen durante el aprendizaje.
+
+Un sistema de aprendizaje adaptativo requiere, en términos generales, tres componentes principales. El primero es un modelo que represente el conocimiento del estudiante y permita estimar qué conocimientos posee y cuáles necesita reforzar. El segundo consiste en un conjunto de actividades o recursos educativos mediante los cuales se desarrolla la práctica. Por último, se encuentra un mecanismo de adaptación que utiliza la información del modelo del estudiante para seleccionar las siguientes actividades, determinar su nivel de dificultad o proporcionar retroalimentación.
