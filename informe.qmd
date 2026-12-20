@@ -34,15 +34,23 @@ format:
         \titlespacing*{\section}{0pt}{0pt}{0pt}
         \titlespacing*{\subsection}{0pt}{0pt}{0pt}
         \titlespacing*{\subsubsection}{0pt}{0pt}{0pt}
+        % Viñetas de listas: punto común
+        \AtBeginDocument{\renewcommand{\labelitemi}{•}}
 ---
 
-# Resumen {.unnumbered}
+# Agradecimientos {.unnumbered .unlisted}
+
+<!-- Pendiente: escribir los agradecimientos. -->
+
+{{< pagebreak >}}
+
+# Resumen {.unnumbered .unlisted}
 
 <!-- Pendiente: escribir el resumen. -->
 
 {{< pagebreak >}}
 
-# Motivación {.unnumbered}
+# Motivación {.unnumbered .unlisted}
 
 Uno de los principales desafíos de la educación consiste en atender a las diferencias individuales que existen entre los estudiantes durante el proceso de aprendizaje. Los conocimientos previos, los ritmos de comprensión y las dificultades varían de un alumno a otro, lo que dificulta ofrecer un acompañamiento personalizado en contextos educativos donde un docente debe atender a múltiples estudiantes simultáneamente. En este sentido, contar con herramientas que permitan identificar estas diferencias y adaptar las actividades podría contribuir a mejorar los procesos de enseñanza y aprendizaje.
 
@@ -55,6 +63,13 @@ En este marco, resulta interesante investigar distintos enfoques que permitan re
 La motivación de este trabajo es, por lo tanto, explorar cómo la combinación de herramientas tecnológicas y métodos estadísticos puede contribuir al desarrollo de experiencias de aprendizaje más personalizadas. En particular, se busca analizar cómo estas herramientas pueden permitir estimar el estado de conocimiento de cada estudiante, identificar sus dificultades y ofrecer actividades adecuadas a sus necesidades, respetando sus propios ritmos de aprendizaje y permitiéndoles avanzar progresivamente hacia un determinado nivel de dominio.
 
 Se busca así investigar alternativas que permitan complementar la enseñanza tradicional, ofreciendo un espacio de aprendizaje personalizado que acompañe al estudiante fuera del aula y que pueda utilizarse, por ejemplo, para consolidar los contenidos trabajados durante las clases y prepararse para las evaluaciones.
+
+{{< pagebreak >}}
+
+```{=latex}
+\renewcommand{\contentsname}{Índice}
+\tableofcontents
+```
 
 {{< pagebreak >}}
 
@@ -79,3 +94,17 @@ Debido a la ausencia de registros reales de estudiantes para la validación inic
 Asimismo, se considera como parte de la propuesta que el proceso de aprendizaje pueda desarrollarse a lo largo de múltiples sesiones. El sistema debería conservar la información obtenida en cada interacción, actualizar el estado estimado del estudiante y permitirle retomar la práctica posteriormente.
 
 El trabajo se orienta, en definitiva, a estudiar cómo distintas herramientas estadísticas y de inteligencia artificial pueden contribuir a la construcción de sistemas capaces de ofrecer experiencias de práctica personalizadas, adaptadas al conocimiento y a la evolución de cada estudiante. Se plantea como una herramienta complementaria a la enseñanza desarrollada por el docente, que permita reforzar los contenidos trabajados en clase y ofrecer oportunidades de ejercitación individualizada.
+
+# Objetivos
+
+## Objetivo general
+
+Estudiar e implementar distintos enfoques para estimar el estado de conocimiento de los estudiantes y modelar su evolución a lo largo de la práctica, mediante la combinación de métodos estadísticos bayesianos e inteligencia artificial generativa, como fundamento para el desarrollo de un sistema de aprendizaje adaptativo aplicado a los contenidos de test de hipótesis e intervalos de confianza.
+
+## Objetivos específicos
+
+- Analizar distintos modelos y enfoques para la estimación del conocimiento del estudiante, incluyendo métodos de inferencia bayesiana con niveles discretos, Bayesian Knowledge Tracing y enfoques basados en modelos de lenguaje, identificando sus fundamentos, supuestos y limitaciones.
+
+- Estructurar el dominio de conocimiento correspondiente a los contenidos de test de hipótesis e intervalos de confianza, identificando sus subtemas, las relaciones de precedencia entre ellos y sus respectivos niveles de dificultad.
+
+**(continuar)**
